@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="QHfZL_3uG0KGjurxQKVuqA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/login" CVScreenId="e7a3b16e-48d5-431f-87f3-95a164d11772" CvTextArea="488, 551, 216, 22" CvTextArgument="Please fill out this field." CvType="Text" DesignTimeRectangle="488, 550, 215, 23" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="ef818c1a-6ddc-4d60-96ad-650c1cf5ea2d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ACME System 1 - Log In' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0b566ad0c804a7a3355c280011dd0284.jpg" xmlns="">0-bCuTKwlMkq88nz_k8pmzQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

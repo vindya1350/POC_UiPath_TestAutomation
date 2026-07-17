@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Password",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "4cmmOiwwPEO90yVKLRywxA",
+  "Reference": "ME0MGRAa3UOBYgDUCwmNaw/4cmmOiwwPEO90yVKLRywxA",
+  "ParentRef": "ME0MGRAa3UOBYgDUCwmNaw/JyqqlZtSB0iG46TO30cBxA",
+  "Created": "2026-07-17T03:05:42.9070771Z",
+  "Updated": "2026-07-17T03:05:42.9070771Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Welcome, ygunarthna@pla…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ts7nZwPblEyiWZGn62Gb0w",
+  "Reference": "ME0MGRAa3UOBYgDUCwmNaw/ts7nZwPblEyiWZGn62Gb0w",
+  "ParentRef": "ME0MGRAa3UOBYgDUCwmNaw/LLp-StkQdU2tAf8gnWFQ4w",
+  "Created": "2026-07-17T03:20:26.4649471Z",
+  "Updated": "2026-07-17T03:20:26.4649471Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

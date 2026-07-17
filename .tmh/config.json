@@ -1,0 +1,9 @@
+{
+  "issueKeyTestcaseValues": {},
+  "testManagerBasePath": "https://cloud.uipath.com/planibzepdln/defaulttenant/testmanager_",
+  "defaultProject": {
+    "id": "8da4e506-fb0b-0000-bd08-0b49e507f334",
+    "name": "UiPath_POC",
+    "key": "POC"
+  }
+}

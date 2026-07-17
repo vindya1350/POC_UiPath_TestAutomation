@@ -1,0 +1,11 @@
+﻿{
+  "Name": "ACME",
+  "Type": "App",
+  "Id": "S01jYjem7E63hqNlkJw_mQ",
+  "Reference": "ME0MGRAa3UOBYgDUCwmNaw/S01jYjem7E63hqNlkJw_mQ",
+  "Created": "2026-07-17T03:05:42.5706635Z",
+  "Updated": "2026-07-17T03:05:42.5706635Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

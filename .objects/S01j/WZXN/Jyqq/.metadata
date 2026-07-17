@@ -1,0 +1,15 @@
+﻿{
+  "Name": "ACME System - Log In Screen",
+  "Type": "Screen",
+  "Id": "JyqqlZtSB0iG46TO30cBxA",
+  "Reference": "ME0MGRAa3UOBYgDUCwmNaw/JyqqlZtSB0iG46TO30cBxA",
+  "ParentRef": "ME0MGRAa3UOBYgDUCwmNaw/WZXNNLFsRkiEYXjXtAOtNw",
+  "Created": "2026-07-17T03:05:42.6548416Z",
+  "Updated": "2026-07-17T03:06:27.9750658Z",
+  "CreatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ],
+  "UpdatedBy": [
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
